@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# keep processed outputs so the repo shows results, but ignore large raw pulls:
+data/raw/gbif_raw.csv
+.venv/
+venv/
